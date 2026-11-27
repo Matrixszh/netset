@@ -48,7 +48,7 @@ export default function SiteFooter({
           <div className="md:col-span-6">
             <SplitText
               tag="p"
-              text="IQRATI"
+              text="IqratIT"
               className={`block text-[12px] font-semibold tracking-[0.35em] ${resolvedBrandClassName}`}
               textAlign="left"
               splitType="chars"
@@ -167,7 +167,7 @@ export default function SiteFooter({
         </div>
 
         <div className="mt-12 flex flex-col gap-3 border-t border-black/10 pt-6 text-[11px] text-black/55 sm:flex-row sm:items-center sm:justify-between">
-          <div className="right-justify">© 2026 IQRATI LLC. All rights reserved.</div>
+          <div className="right-justify">© 2026 IqratIT LLC. All rights reserved.</div>
           Smart Solutions for a Digital World.
         </div>
       </div>

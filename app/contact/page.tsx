@@ -6,16 +6,16 @@ import SiteNavbar from "@/components/SiteNavbar";
 import SplitText from "@/components/SplitText";
 
 export const metadata: Metadata = {
-  title: "Contact Us | IQRATI",
+  title: "Contact Us | IqratIT",
   description:
-    "Get in touch with IQRATI LLC. Discuss fintech, education, government, AI, chatbot and CRM projects, or send a brief. Phone +1 (331) 246-6413.",
+    "Get in touch with IqratIT LLC. Discuss fintech, education, government, AI, chatbot and CRM projects, or send a brief. Phone +1 (331) 246-6413.",
 };
 
 const contactChannels = [
   {
     title: "Direct Contact",
     subtitle: "Primary point of contact",
-    label: "IQRATI LLC",
+    label: "IqratIT LLC",
     supporting:
       "Talk to our team about your project, your timelines and the outcomes you are aiming for.",
     icon: (
@@ -144,7 +144,7 @@ export default function ContactPage() {
           <div className="mx-auto flex min-h-[540px] max-w-[1480px] flex-col items-center justify-center text-center">
             <SplitText
               tag="p"
-              text="Contact IQRATI / 04"
+              text="Contact IqratIT / 04"
               className="text-[10px] font-medium uppercase tracking-[0.38em] text-[#b42318]"
               textAlign="center"
               splitType="chars"

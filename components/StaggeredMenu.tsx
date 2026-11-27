@@ -456,8 +456,8 @@ export const StaggeredMenu: React.FC<StaggeredMenuProps> = ({
             />
           </div>
 
-          <Link href="/" className="sm-brand-desktop pointer-events-auto" aria-label="IQRATI home">
-            IQRATI
+          <Link href="/" className="sm-brand-desktop pointer-events-auto" aria-label="IqratIT home">
+            IqratIT
           </Link>
 
           <button

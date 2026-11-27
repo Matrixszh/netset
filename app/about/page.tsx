@@ -8,9 +8,9 @@ import SiteFooter from "@/components/SiteFooter";
 import SiteNavbar from "@/components/SiteNavbar";
 import SplitText from "@/components/SplitText";
 
-const PAGE_TITLE = "About Us | IQRATI";
+const PAGE_TITLE = "About Us | IqratIT";
 const PAGE_DESCRIPTION =
-  "IQRATI LLC — Smart Solutions for a Digital World. Learn about our company overview, mission, vision, approach, commitment to innovation and focus on customer success.";
+  "IqratIT LLC — Smart Solutions for a Digital World. Learn about our company overview, mission, vision, approach, commitment to innovation and focus on customer success.";
 
 type PillarCard = {
   id: string;
@@ -133,7 +133,7 @@ export default function AboutPage() {
           <div className="mx-auto flex flex-col items-center text-center">
             <SplitText
               tag="p"
-              text="ABOUT IQRATI / 01"
+              text="ABOUT IqratIT / 01"
               className="block text-[10px] font-medium uppercase tracking-[0.34em] text-[#7C3AED]"
               textAlign="center"
               splitType="chars"
@@ -170,7 +170,7 @@ export default function AboutPage() {
 
             <SplitText
               tag="p"
-              text="At IQRATI, the journey began with a simple idea — to make technology accessible, efficient, and empowering for businesses of all sizes. We believe in the power of innovation to transform businesses and create meaningful digital experiences. Our team focuses on understanding client needs, turning challenges into opportunities, and delivering technology solutions that produce measurable results."
+              text="At IqratIT, the journey began with a simple idea — to make technology accessible, efficient, and empowering for businesses of all sizes. We believe in the power of innovation to transform businesses and create meaningful digital experiences. Our team focuses on understanding client needs, turning challenges into opportunities, and delivering technology solutions that produce measurable results."
               className="mt-5 block max-w-[620px] text-[13px] leading-6 text-black/70 sm:text-[14px]"
               textAlign="center"
               splitType="words"
@@ -428,7 +428,7 @@ export default function AboutPage() {
 
               <SplitText
                 tag="h2"
-                text="READY TO BUILD WITH IQRATI?"
+                text="READY TO BUILD WITH IqratIT?"
                 className="relative mx-auto block max-w-[800px] text-[28px] font-black uppercase leading-[0.95] tracking-[-0.04em] text-[#171717] sm:text-[42px]"
                 textAlign="center"
                 splitType="chars"
@@ -471,7 +471,7 @@ export default function AboutPage() {
 
               <div className="relative mt-2 flex flex-col items-center gap-1 text-[11px] uppercase tracking-[0.18em] text-black/60">
                 <span>
-                  Contact: <span className="text-black/80">IQRATI LLC</span>
+                  Contact: <span className="text-black/80">IqratIT LLC</span>
                 </span>
                 <a
                   href="mailto:Faizanali.35157@gmail.com"

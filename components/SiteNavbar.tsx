@@ -13,8 +13,8 @@ type SiteNavbarProps = {
 
 const menuItems = [
   { label: "Home", ariaLabel: "Go to home page", link: "/" },
-  { label: "About", ariaLabel: "Learn about IQRATI", link: "/about" },
-  { label: "Contact", ariaLabel: "Get in touch", link: "/contact" },
+  { label: "About", ariaLabel: "Learn about IqratIT", link: "/about" },
+  { label: "Contact ", ariaLabel: "Get in touch", link: "/contact" },
 ];
 
 const socialItems = [

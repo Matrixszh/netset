@@ -233,7 +233,7 @@ const spotlightSections: SpotlightSectionProps[] = projects.map(
 
                 <SplitText
                   tag="p"
-                  text="At IQRATI, the journey began with a simple idea — to make technology accessible, efficient, and empowering for businesses of all sizes. We believe in the power of innovation to transform businesses and create meaningful digital experiences. Our team focuses on understanding client needs, turning challenges into opportunities, and delivering technology solutions that produce measurable results."
+                  text="At IqratIT, the journey began with a simple idea — to make technology accessible, efficient, and empowering for businesses of all sizes. We believe in the power of innovation to transform businesses and create meaningful digital experiences. Our team focuses on understanding client needs, turning challenges into opportunities, and delivering technology solutions that produce measurable results."
                   className="mt-8 max-w-[720px] text-[14px] leading-[1.85] tracking-[-0.01em] text-black/70 md:text-[15px]"
                   textAlign="left"
                   splitType="words"
@@ -263,7 +263,7 @@ const spotlightSections: SpotlightSectionProps[] = projects.map(
               />
               <SplitText
                 tag="h2"
-                text="IQRATI — SMART SOLUTIONS FOR A DIGITAL WORLD."
+                text="IqratIT — SMART SOLUTIONS FOR A DIGITAL WORLD."
                 className="mt-6 max-w-[320px] text-[26px] font-black uppercase leading-[0.94] tracking-[-0.05em] text-[#171717] sm:max-w-[520px] sm:text-[42px] md:max-w-none md:text-[64px]"
                 textAlign="left"
                 splitType="words, chars"
@@ -274,7 +274,7 @@ const spotlightSections: SpotlightSectionProps[] = projects.map(
               />
               <SplitText
                 tag="p"
-                text="From payments and financial analytics to AI-powered automation, IQRATI connects distributed teams, markets and audiences into one coordinated digital experience."
+                text="From payments and financial analytics to AI-powered automation, IqratIT connects distributed teams, markets and audiences into one coordinated digital experience."
                 className="mt-6 max-w-[330px] text-[14px] leading-7 text-black/70 sm:max-w-[560px] sm:text-[16px] sm:leading-8"
                 textAlign="left"
                 splitType="words"
@@ -397,7 +397,7 @@ const spotlightSections: SpotlightSectionProps[] = projects.map(
             <div className="relative">
               <SplitText
                 tag="h2"
-                text={"READY TO BUILD WITH\nIQRATI?"}
+                text={"READY TO BUILD WITH\nIqratIT?"}
                 className="block text-center text-[24px] font-black uppercase leading-[1.05] tracking-[-0.03em] sm:text-6xl"
                 textAlign="center"
                 splitType="lines"

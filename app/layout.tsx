@@ -14,9 +14,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "IQRATI — Smart Solutions for a Digital World",
+  title: "IqratIT — Smart Solutions for a Digital World",
   description:
-    "IQRATI LLC delivers fintech, education, government, AI, chatbot and CRM technology solutions that make technology accessible, efficient and empowering for businesses of all sizes.",
+    "IqratIT LLC delivers fintech, education, government, AI, chatbot and CRM technology solutions that make technology accessible, efficient and empowering for businesses of all sizes.",
 };
 
 export default function RootLayout({
