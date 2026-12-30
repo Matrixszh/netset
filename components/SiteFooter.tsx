@@ -21,8 +21,8 @@ const socialLinks = [
 ];
 
 const contactLinks = [
-  { label: "Faizanali.35157@gmail.com", href: "mailto:Faizanali.35157@gmail.com" },
-  { label: "+1 (331) 246-6413", href: "tel:+13312466413" },
+  { label: "hr@iqratit.com", href: "mailto:hr@iqratit.com" },
+  { label: "+1 (331) 243-6388", href: "tel:+13312436388" },
   { label: "Start a Project", href: "/contact" },
 ];
 
